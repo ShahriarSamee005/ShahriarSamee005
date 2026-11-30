@@ -85,8 +85,8 @@ COMMUNITY  IEEE Computer Society
 <!-- PINNED:START -->
 <table>
 <tr><td width="50%"><a href="https://github.com/ShahriarSamee005/ChronoPlan"><img src="./assets/projects/ChronoPlan.svg" width="100%" alt="ChronoPlan"/></a></td><td width="50%"><a href="https://github.com/ShahriarSamee005/BeyondSilence"><img src="./assets/projects/BeyondSilence.svg" width="100%" alt="BeyondSilence"/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/ShahriarSamee005/CodexHackathon"><img src="./assets/projects/CodexHackathon.svg" width="100%" alt="CodexHackathon"/></a></td><td width="50%"><a href="https://github.com/ShahriarSamee005/Explaniarmus"><img src="./assets/projects/Explaniarmus.svg" width="100%" alt="Explaniarmus"/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/ShahriarSamee005/Digital-Delta-Hackfusion"><img src="./assets/projects/Digital-Delta-Hackfusion.svg" width="100%" alt="Digital-Delta-Hackfusion"/></a></td><td width="50%"><a href="https://github.com/ShahriarSamee005/work_sleep_repeat"><img src="./assets/projects/work_sleep_repeat.svg" width="100%" alt="work_sleep_repeat"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ShahriarSamee005/Voyage"><img src="./assets/projects/Voyage.svg" width="100%" alt="Voyage"/></a></td><td width="50%"><a href="https://github.com/ShahriarSamee005/work_sleep_repeat"><img src="./assets/projects/work_sleep_repeat.svg" width="100%" alt="work_sleep_repeat"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ShahriarSamee005/CodexHackathon"><img src="./assets/projects/CodexHackathon.svg" width="100%" alt="CodexHackathon"/></a></td><td width="50%"><a href="https://github.com/ShahriarSamee005/Digital-Delta-Hackfusion"><img src="./assets/projects/Digital-Delta-Hackfusion.svg" width="100%" alt="Digital-Delta-Hackfusion"/></a></td></tr>
 </table>
 <!-- PINNED:END -->
 
